@@ -1,0 +1,8 @@
+<%- include("header.ejs") %>
+<div class="main">
+<h1> <%= locals.message ? message : "Select Grab or Drop to operate" %></h1>
+<div class="btn_container">
+    <a href="/grab">Grab</a>
+    <a href="/drop">drop</a>
+</div>
+</div>
